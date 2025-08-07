@@ -1,0 +1,84 @@
+/* Header styling */
+.Header {
+  background-color: #3a3939;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  justify-content: center;
+  font-family: 'poppins',sans-serif;
+  border-radius: 2rem;
+}
+
+
+.Header a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  padding-bottom: 4px;
+  font-family: 'poppins',sans-serif;
+}
+
+.Header a:hover {
+  color: #81551f;
+}
+.Header a::after{
+    content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background-color: #81551f;
+  transition: width 0.3s ease;
+}
+.Header a:hover::after{
+  width: 70%;
+}
+.about-text{
+  font-size: 1.9rem;
+  font-family: 'poppins',sans-serif;
+  text-align: center;
+  margin-top: 10rem;
+  color: skyblue;
+
+}
+body{
+  background-color: #222;
+}
+.increment-button {
+  text-align: center;
+  margin-top: 4rem;
+  padding: 2px;
+  background-color: #2d2d2d;
+  border-radius: 12px;
+  width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.increment-button p {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #dbd3d3;
+}
+
+.increment-button button {
+  padding: 12px 24px;
+  font-size: 18px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-bottom: 2rem;
+}
+
+.increment-button button:hover {
+  background-color: #0056b3;
+}
